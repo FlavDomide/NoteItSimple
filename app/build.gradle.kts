@@ -8,12 +8,12 @@ plugins {
 
 android {
     namespace = "note.simple.noteitsimple"
-    compileSdk = 35
+    compileSdk = 36
 
     defaultConfig {
         applicationId = "note.simple.noteitsimple"
         minSdk = 24
-        targetSdk = 35
+        targetSdk = 36
         versionCode = 4
         versionName = "1.0"
 
