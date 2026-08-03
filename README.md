@@ -39,3 +39,11 @@ Hilt - Dependency Injection
 The app follows the MVVM (Model-View-ViewModel) architecture, which ensures a clear separation between UI and business logic:
 (Jetpack Compose) ↔ ViewModel ↔ Use Case ↔ Repository ↔ Room Database
 Presentation ↔ Domain ↔ Data
+
+
+**Created: 2026-08-03**
+Alias: NoteItSimple
+Keystore password: Hint -> Fraierica
+Key password: Hint - Fraierica
+Google Play App Signing: Enabled
+Need only to use the keyStore to sign it -> then generate a signed bundle -> then create a new release 
